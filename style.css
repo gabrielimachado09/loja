@@ -1,0 +1,52 @@
+    .body{
+    display: grid;
+    grid-template-areas: 
+    "cabeca"
+    "braco corpo"
+    "pe pe"
+    ;
+    grid-template-rows: 100px 500px 100px;
+    grid-template-columns: 1fr 2fr;
+
+
+}
+
+header{
+background-color: aquamarine;
+grid-area: cabeca;
+}
+aside{
+background-color: blueviolet;
+grid-area: braco;
+}
+main{
+background-color: blue;
+grid-area: corpo;
+}
+footer{
+background-color: chocolate;
+grid-area: pe;
+
+}
+
+@media only screen and (max-width: 850px){
+    body{
+        display: grid;
+        grid-template-areas: 
+        "cabeca"
+        "braco"
+        "corpo"
+        "pe";
+        grid-template-rows: 100px auto 100px;
+        grid-template-columns: auto;
+
+}
+
+
+    aside{
+     display: none;
+}
+
+
+
+}
